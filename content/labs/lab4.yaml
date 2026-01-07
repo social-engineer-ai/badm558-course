@@ -1,0 +1,72 @@
+lab: 4
+title: "Streaming Pipeline with Kinesis"
+module: "Real-Time Patterns"
+weeks: [10, 11]
+points: 30
+status: "visible"
+
+overview: |
+  Build a real-time streaming pipeline using AWS Kinesis to process user
+  interaction events from the JobMatch platform. Connect streaming data
+  to Lambda functions and storage.
+
+objectives:
+  - "Create Kinesis Data Stream"
+  - "Implement producer to send events"
+  - "Create Lambda consumer function"
+  - "Connect to Kinesis Firehose for storage"
+  - "Handle errors and retries"
+
+prerequisites:
+  - "Completed Labs 1-3"
+  - "Understanding of streaming concepts"
+  - "Lambda function basics"
+
+resources_to_create:
+  - type: "Kinesis Data Stream"
+    name: "jobmatch-{username}-events"
+  - type: "Lambda Function"
+    name: "jobmatch_{username}_event_processor"
+  - type: "Kinesis Firehose"
+    name: "jobmatch-{username}-firehose"
+  - type: "S3 Output"
+    path: "s3://jobmatch-{username}-datalake/events/"
+
+rubric:
+  - requirement: "Kinesis stream created with correct config"
+    points: 10
+  - requirement: "Producer sends events successfully"
+    points: 5
+  - requirement: "Lambda function processes events"
+    points: 10
+  - requirement: "Firehose delivers to S3"
+    points: 10
+  - requirement: "Error handling implemented"
+    points: 5
+  - requirement: "Batch processing configured"
+    points: 5
+  - requirement: "Monitoring configured"
+    points: 5
+
+event_types:
+  - name: "job_view"
+    description: "User views a job posting"
+  - name: "job_apply"
+    description: "User applies to a job"
+  - name: "profile_update"
+    description: "User updates their profile"
+  - name: "search"
+    description: "User searches for jobs"
+
+starter_code:
+  files:
+    - "lab4_producer.py"
+    - "lab4_lambda.py"
+    - "lab4_starter.py"
+
+self_check:
+  command: "python lab4_student_check.py --username YOUR_USERNAME"
+
+case_study:
+  name: "JobMatch"
+  context: "Processing real-time user interactions for analytics and recommendations"

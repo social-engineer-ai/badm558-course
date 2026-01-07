@@ -1,0 +1,75 @@
+week: 1
+module: "Foundations"
+title: "What Is Data Infrastructure?"
+description: "Introduction to data infrastructure and why it matters for business. Meet the JobMatch scenario."
+status: "visible"
+
+learning_goals:
+  - "Understand what data infrastructure is and why it matters for business"
+  - "Grasp the modern data stack conceptually"
+  - "Understand the JobMatch business context"
+
+classes:
+  - number: 1
+    title: "Introduction & Why Data Infrastructure Matters"
+    duration: 80
+    topics:
+      - "Course structure and syllabus"
+      - "Why data infrastructure is a business issue"
+      - "Real-world infrastructure failures"
+      - "Introduction to JobMatch"
+    activities:
+      - time: "0-15"
+        activity: "Course intro, syllabus, grading overview"
+      - time: "15-35"
+        activity: "Discussion: What happens when data infrastructure fails?"
+      - time: "35-55"
+        activity: "Introduce JobMatch: the business, the data, the problems"
+      - time: "55-75"
+        activity: "Demo: Show JobMatch data flowing through a sample pipeline"
+      - time: "75-80"
+        activity: "Preview next class, assign pre-work"
+
+  - number: 2
+    title: "The Modern Data Stack"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "The Modern Data Stack Explained"
+        duration: 15
+        layer: 2
+      - type: "reading"
+        title: "Overview of data platform components"
+    topics:
+      - "Mapping the data infrastructure landscape"
+      - "Understanding roles of different components"
+      - "How pieces connect in a data stack"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 1: Concept check on video content"
+      - time: "5-25"
+        activity: "Discussion: Draw the modern data stack together"
+      - time: "25-45"
+        activity: "Multi-industry examples: Netflix, bank, retailer architectures"
+      - time: "45-65"
+        activity: "JobMatch: What components does JobMatch need?"
+      - time: "65-80"
+        activity: "Hands-on: First look at AWS console"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 1: Modern Data Stack"
+    points: 10
+    description: "Concept check on video content, paper-based"
+
+resources:
+  - title: "Course Syllabus"
+    type: "document"
+  - title: "JobMatch Overview"
+    type: "document"
+  - title: "Data Infrastructure Failure Cases"
+    type: "reading"
+
+case_study:
+  name: "JobMatch"
+  context: "Introduction to the JobMatch platform and its data challenges"

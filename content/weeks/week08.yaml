@@ -1,0 +1,72 @@
+week: 8
+module: "Query Layer"
+title: "Snowflake & Data Warehouses"
+description: "Introduction to Snowflake and cloud data warehouse concepts."
+status: "visible"
+
+learning_goals:
+  - "Understand when to use a data warehouse"
+  - "Learn Snowflake architecture basics"
+  - "Compare lakehouse vs warehouse"
+  - "Complete Lab 3 and Mini Project 1"
+
+classes:
+  - number: 15
+    title: "Cloud Data Warehouses"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Data Warehouses: Why They Still Matter"
+        duration: 10
+        layer: 2
+      - type: "reading"
+        title: "Snowflake architecture overview"
+    topics:
+      - "Data warehouse concepts"
+      - "Snowflake architecture"
+      - "When warehouse vs lakehouse"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 8: Warehouse concepts"
+      - time: "5-25"
+        activity: "Discussion: Warehouse vs lakehouse decision factors"
+      - time: "25-50"
+        activity: "Demo: Snowflake basics"
+      - time: "50-80"
+        activity: "Lab 3 work session"
+
+  - number: 16
+    title: "Lab 3 & Mini Project 1"
+    duration: 80
+    topics:
+      - "Lab 3 completion"
+      - "Mini Project 1 work"
+      - "Midterm preparation"
+    activities:
+      - time: "0-40"
+        activity: "Lab 3 completion and submission"
+      - time: "40-80"
+        activity: "Mini Project 1 work session"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 8: Warehouse Concepts"
+    points: 10
+  - type: "lab"
+    title: "Lab 3: Query Layer with Athena"
+    points: 30
+    due: "End of Week 8"
+  - type: "project"
+    title: "Mini Project 1"
+    points: 100
+    due: "End of Week 8"
+
+labs:
+  - number: 3
+    title: "Query Layer with Athena"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Building analytics layer for business intelligence"

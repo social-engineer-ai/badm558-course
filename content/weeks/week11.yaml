@@ -1,0 +1,67 @@
+week: 11
+module: "Real-Time Patterns"
+title: "Event-Driven Architecture"
+description: "Lambda functions and event-driven patterns for streaming data."
+status: "visible"
+
+learning_goals:
+  - "Understand event-driven architecture patterns"
+  - "Use AWS Lambda for event processing"
+  - "Connect streaming to storage"
+  - "Complete Lab 4"
+
+classes:
+  - number: 21
+    title: "Event-Driven Architecture"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Event-Driven Architecture Patterns"
+        duration: 12
+        layer: 2
+      - type: "video"
+        title: "AWS Lambda Basics"
+        duration: 8
+        layer: 1
+    topics:
+      - "Event-driven patterns"
+      - "Producers and consumers"
+      - "Lambda triggers"
+    activities:
+      - time: "0-25"
+        activity: "Discussion: Event-driven design principles"
+      - time: "25-50"
+        activity: "Demo: Lambda + Kinesis integration"
+      - time: "50-80"
+        activity: "Lab 4 work session"
+
+  - number: 22
+    title: "Lab 4 Completion"
+    duration: 80
+    topics:
+      - "Lab 4 completion"
+      - "Streaming best practices"
+      - "Error handling in streaming"
+    activities:
+      - time: "0-50"
+        activity: "Lab 4 completion and self-check"
+      - time: "50-70"
+        activity: "Review: Common streaming patterns"
+      - time: "70-80"
+        activity: "Preview: Orchestration concepts"
+
+assessments:
+  - type: "lab"
+    title: "Lab 4: Streaming Pipeline with Kinesis"
+    points: 30
+    due: "End of Week 11"
+
+labs:
+  - number: 4
+    title: "Streaming Pipeline with Kinesis"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Processing real-time job application and user interaction events"

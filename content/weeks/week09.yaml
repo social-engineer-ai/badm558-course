@@ -1,0 +1,45 @@
+week: 9
+module: "Assessment"
+title: "Midterm"
+description: "Cumulative assessment covering Modules 1-3."
+status: "visible"
+
+learning_goals:
+  - "Demonstrate understanding of data infrastructure concepts"
+  - "Apply knowledge to architecture decisions"
+  - "Analyze trade-offs in storage and transformation"
+
+classes:
+  - number: 17
+    title: "Midterm Review"
+    duration: 80
+    topics:
+      - "Review of Modules 1-3"
+      - "Q&A session"
+      - "Practice problems"
+    activities:
+      - time: "0-40"
+        activity: "Review: Key concepts from first half"
+      - time: "40-80"
+        activity: "Q&A and practice problems"
+
+  - number: 18
+    title: "Midterm Exam"
+    duration: 80
+    topics:
+      - "Cumulative assessment"
+    activities:
+      - time: "0-80"
+        activity: "Midterm Exam"
+
+assessments:
+  - type: "exam"
+    title: "Midterm Exam"
+    points: 100
+    description: "Cumulative assessment covering foundations, storage, transformation, and query layer"
+
+resources:
+  - title: "Midterm Study Guide"
+    type: "document"
+  - title: "Practice Problems"
+    type: "exercise"

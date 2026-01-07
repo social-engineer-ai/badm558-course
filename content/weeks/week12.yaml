@@ -1,0 +1,71 @@
+week: 12
+module: "Orchestration"
+title: "Pipeline Orchestration"
+description: "Coordinating data pipelines with Step Functions and workflow concepts."
+status: "visible"
+
+learning_goals:
+  - "Understand orchestration concepts"
+  - "Use AWS Step Functions"
+  - "Design reliable workflows"
+  - "Complete Lab 5 and Mini Project 2"
+
+classes:
+  - number: 23
+    title: "Orchestration Concepts"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Orchestration: Connecting the Pieces"
+        duration: 12
+        layer: 2
+      - type: "reading"
+        title: "Airflow vs Step Functions comparison"
+    topics:
+      - "Why orchestration matters"
+      - "DAGs and dependencies"
+      - "Error handling and retries"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 11: Orchestration concepts"
+      - time: "5-25"
+        activity: "Discussion: When do pipelines fail?"
+      - time: "25-50"
+        activity: "Demo: Step Functions basics"
+      - time: "50-80"
+        activity: "Lab 5 introduction"
+
+  - number: 24
+    title: "Lab 5 & Mini Project 2"
+    duration: 80
+    topics:
+      - "Lab 5 implementation"
+      - "Mini Project 2 work"
+    activities:
+      - time: "0-40"
+        activity: "Lab 5 work session"
+      - time: "40-80"
+        activity: "Mini Project 2 work session"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 11: Orchestration"
+    points: 10
+  - type: "lab"
+    title: "Lab 5: Pipeline Orchestration"
+    points: 30
+    due: "End of Week 12"
+  - type: "project"
+    title: "Mini Project 2"
+    points: 150
+    due: "End of Week 12"
+
+labs:
+  - number: 5
+    title: "Pipeline Orchestration with Step Functions"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Orchestrating end-to-end data pipeline for ML model training"

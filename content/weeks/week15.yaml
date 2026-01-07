@@ -1,0 +1,58 @@
+week: 15
+module: "GenAI Infrastructure"
+title: "Data Infrastructure for AI"
+description: "Vector databases, RAG, and AI infrastructure patterns (Required for 558, Optional for 358)."
+status: "visible"
+
+learning_goals:
+  - "Understand vector databases"
+  - "Learn RAG architecture patterns"
+  - "AI/ML infrastructure considerations"
+  - "Final project work"
+
+classes:
+  - number: 29
+    title: "AI Infrastructure"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Data Infrastructure for GenAI"
+        duration: 15
+        layer: 2
+      - type: "reading"
+        title: "Vector database comparison"
+    topics:
+      - "Vector embeddings and similarity search"
+      - "RAG architecture"
+      - "AI serving infrastructure"
+    activities:
+      - time: "0-25"
+        activity: "Discussion: What makes AI infrastructure different?"
+      - time: "25-50"
+        activity: "Demo: Vector database basics"
+      - time: "50-80"
+        activity: "Final project work session"
+
+  - number: 30
+    title: "Final Project Work"
+    duration: 80
+    topics:
+      - "Final project development"
+      - "Architecture review sessions"
+    activities:
+      - time: "0-80"
+        activity: "Final project work and instructor consultations"
+
+resources:
+  - title: "Vector Database Comparison"
+    type: "reference"
+  - title: "RAG Architecture Patterns"
+    type: "reading"
+  - title: "AI Infrastructure Best Practices"
+    type: "guide"
+
+case_study:
+  name: "JobMatch"
+  context: "Building infrastructure for AI-powered job recommendations"
+
+note: "This module is required for BADM 558 (Masters) and optional for BADM 358 (Undergrad)"

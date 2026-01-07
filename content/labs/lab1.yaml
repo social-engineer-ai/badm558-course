@@ -1,0 +1,75 @@
+lab: 1
+title: "Building the JobMatch Data Lake"
+module: "Storage & Data Lake"
+weeks: [3, 4]
+points: 30
+status: "visible"
+
+overview: |
+  In this lab, students create an S3-based data lake with a three-zone architecture
+  and AWS Glue catalog. This foundational lab establishes the storage layer for all
+  subsequent labs.
+
+objectives:
+  - "Create S3 bucket with correct naming conventions"
+  - "Implement raw/cleaned/curated zone structure"
+  - "Upload JobMatch data files"
+  - "Create Glue database and configure crawler"
+  - "Verify tables are created in the catalog"
+
+prerequisites:
+  - "AWS account with IAM credentials configured"
+  - "Python 3.8+ with boto3 installed"
+  - "JobMatch sample data files"
+
+resources_to_create:
+  - type: "S3 Bucket"
+    name: "jobmatch-{username}-datalake"
+  - type: "Glue Database"
+    name: "jobmatch_{username}_db"
+  - type: "Glue Crawler"
+    name: "jobmatch_{username}_crawler"
+
+rubric:
+  - requirement: "S3 bucket with correct naming"
+    points: 10
+  - requirement: "Raw zone folder structure"
+    points: 5
+  - requirement: "Cleaned zone folder structure"
+    points: 5
+  - requirement: "Curated zone folder structure"
+    points: 5
+  - requirement: "CSV files uploaded (6 files)"
+    points: 15
+  - requirement: "Glue database created"
+    points: 10
+  - requirement: "Glue crawler created"
+    points: 10
+  - requirement: "Tables created in catalog"
+    points: 10
+
+starter_code:
+  file: "lab1_starter.py"
+  instructions: |
+    1. Open exercise/lab1_starter.py
+    2. Update YOUR_USERNAME with your IAM username
+    3. Fill in the TODO sections
+    4. Run the script: python lab1_starter.py
+
+self_check:
+  command: "python lab1_student_check.py --username YOUR_USERNAME"
+  output: "JSON file to upload to Canvas"
+
+troubleshooting:
+  - issue: "BucketAlreadyExists"
+    solution: "S3 names are global; verify username is correct"
+  - issue: "AccessDenied"
+    solution: "Check IAM permissions and credentials"
+  - issue: "No tables after crawler"
+    solution: "Ensure CSVs are in correct paths"
+  - issue: "EntityNotFoundException"
+    solution: "Create database before crawler"
+
+case_study:
+  name: "JobMatch"
+  context: "Establishing the data lake foundation for the job matching platform"

@@ -1,0 +1,78 @@
+lab: 5
+title: "Pipeline Orchestration with Step Functions"
+module: "Orchestration"
+weeks: [12]
+points: 30
+status: "visible"
+
+overview: |
+  Build an orchestrated data pipeline using AWS Step Functions to coordinate
+  multiple Glue jobs and Lambda functions. Implement error handling, retries,
+  and monitoring.
+
+objectives:
+  - "Design Step Functions state machine"
+  - "Orchestrate multiple Glue jobs"
+  - "Implement error handling and retries"
+  - "Configure SNS notifications"
+  - "Create scheduled execution"
+
+prerequisites:
+  - "Completed Labs 1-4"
+  - "Understanding of workflow concepts"
+  - "Glue jobs from Lab 2"
+
+resources_to_create:
+  - type: "Step Functions State Machine"
+    name: "jobmatch-{username}-pipeline"
+  - type: "EventBridge Rule"
+    name: "jobmatch-{username}-schedule"
+  - type: "SNS Topic"
+    name: "jobmatch-{username}-alerts"
+  - type: "IAM Role"
+    name: "jobmatch-{username}-stepfunctions-role"
+
+rubric:
+  - requirement: "State machine created with correct structure"
+    points: 10
+  - requirement: "Glue jobs orchestrated correctly"
+    points: 10
+  - requirement: "Error handling states implemented"
+    points: 5
+  - requirement: "Retry logic configured"
+    points: 5
+  - requirement: "SNS notifications working"
+    points: 5
+  - requirement: "Schedule configured"
+    points: 5
+  - requirement: "End-to-end execution succeeds"
+    points: 10
+
+pipeline_stages:
+  - name: "Extract"
+    tasks:
+      - "Check for new data"
+      - "Trigger raw data ingestion"
+  - name: "Transform"
+    tasks:
+      - "Run raw-to-cleaned ETL"
+      - "Run cleaned-to-curated ETL"
+  - name: "Validate"
+    tasks:
+      - "Run quality checks"
+      - "Update catalog"
+  - name: "Notify"
+    tasks:
+      - "Send success/failure notification"
+
+starter_code:
+  files:
+    - "lab5_state_machine.json"
+    - "lab5_starter.py"
+
+self_check:
+  command: "python lab5_student_check.py --username YOUR_USERNAME"
+
+case_study:
+  name: "JobMatch"
+  context: "Automating the daily data refresh for the JobMatch analytics platform"

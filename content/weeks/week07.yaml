@@ -1,0 +1,70 @@
+week: 7
+module: "Query Layer"
+title: "Athena & Lakehouse"
+description: "Building the query layer with AWS Athena and lakehouse concepts."
+status: "visible"
+
+learning_goals:
+  - "Query data lakes efficiently with Athena"
+  - "Understand lakehouse architecture"
+  - "Optimize query performance"
+  - "Begin Lab 3"
+
+classes:
+  - number: 13
+    title: "AWS Athena Deep Dive"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Lakehouse: The Best of Both Worlds?"
+        duration: 12
+        layer: 2
+      - type: "video"
+        title: "Athena Query Basics"
+        duration: 8
+        layer: 1
+    topics:
+      - "Lakehouse architecture"
+      - "Athena query engine"
+      - "Cost and performance optimization"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 7: Query layer concepts"
+      - time: "5-25"
+        activity: "Discussion: When is a data lake enough?"
+      - time: "25-45"
+        activity: "Demo: Athena queries on JobMatch data"
+      - time: "45-80"
+        activity: "Hands-on: Write and optimize Athena queries"
+
+  - number: 14
+    title: "Query Optimization"
+    duration: 80
+    pre_class:
+      - type: "reading"
+        title: "Athena performance tuning guide"
+    topics:
+      - "Partitioning for query performance"
+      - "File format impact on queries"
+      - "Cost-based optimization"
+    activities:
+      - time: "0-30"
+        activity: "Lab 3 introduction: Query layer implementation"
+      - time: "30-60"
+        activity: "Exercise: Optimize slow queries"
+      - time: "60-80"
+        activity: "Discussion: Cost vs performance trade-offs"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 7: Query Layer Concepts"
+    points: 10
+
+labs:
+  - number: 3
+    title: "Query Layer with Athena"
+    starts_this_week: true
+
+case_study:
+  name: "JobMatch"
+  context: "Enabling business analysts to query job matching data"

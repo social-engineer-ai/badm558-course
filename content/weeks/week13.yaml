@@ -1,0 +1,66 @@
+week: 13
+module: "Advanced Patterns"
+title: "Distributed Processing"
+description: "Spark, Databricks, and distributed data processing patterns."
+status: "visible"
+
+learning_goals:
+  - "Understand when distributed processing is needed"
+  - "Introduction to Spark concepts"
+  - "Databricks platform overview"
+  - "Begin Lab 6"
+
+classes:
+  - number: 25
+    title: "Distributed Processing"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "When You Need Distributed Processing"
+        duration: 12
+        layer: 2
+      - type: "reading"
+        title: "Spark fundamentals overview"
+    topics:
+      - "When to go distributed"
+      - "Spark architecture"
+      - "Databricks platform"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 12: Distributed processing concepts"
+      - time: "5-25"
+        activity: "Discussion: Scale-up vs scale-out"
+      - time: "25-50"
+        activity: "Demo: Databricks Community Edition"
+      - time: "50-80"
+        activity: "Lab 6 introduction"
+
+  - number: 26
+    title: "Delta Lake & Data Lakehouse"
+    duration: 80
+    pre_class:
+      - type: "reading"
+        title: "Delta Lake features and benefits"
+    topics:
+      - "Delta Lake concepts"
+      - "ACID on data lakes"
+      - "Time travel and versioning"
+    activities:
+      - time: "0-30"
+        activity: "Discussion: Why Delta Lake matters"
+      - time: "30-80"
+        activity: "Lab 6 work session"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 12: Distributed Processing"
+    points: 10
+
+labs:
+  - number: 6
+    title: "Advanced Patterns with Databricks"
+    starts_this_week: true
+
+case_study:
+  name: "JobMatch"
+  context: "Processing large-scale job matching data with Spark"

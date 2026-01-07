@@ -1,0 +1,63 @@
+week: 14
+module: "Advanced Patterns"
+title: "Infrastructure at Scale"
+description: "Data mesh, cost optimization, and production patterns."
+status: "visible"
+
+learning_goals:
+  - "Understand data mesh concepts"
+  - "Learn cost optimization strategies"
+  - "Complete Lab 6"
+  - "Production-ready patterns"
+
+classes:
+  - number: 27
+    title: "Data Mesh & Organization"
+    duration: 80
+    pre_class:
+      - type: "reading"
+        title: "Data Mesh principles"
+      - type: "reading"
+        title: "AWS cost optimization guide"
+    topics:
+      - "Data mesh concepts"
+      - "Domain-oriented ownership"
+      - "Self-serve data infrastructure"
+    activities:
+      - time: "0-25"
+        activity: "Discussion: Who owns the data?"
+      - time: "25-50"
+        activity: "Case: Large organization data strategy"
+      - time: "50-80"
+        activity: "Lab 6 work session"
+
+  - number: 28
+    title: "Cost Optimization & Lab 6"
+    duration: 80
+    topics:
+      - "Cost monitoring and optimization"
+      - "Lab 6 completion"
+      - "Final project preparation"
+    activities:
+      - time: "0-30"
+        activity: "Discussion: Optimizing cloud costs"
+      - time: "30-60"
+        activity: "Lab 6 completion and submission"
+      - time: "60-80"
+        activity: "Final project requirements and teams"
+
+assessments:
+  - type: "lab"
+    title: "Lab 6: Advanced Patterns with Databricks"
+    points: 30
+    due: "End of Week 14"
+
+labs:
+  - number: 6
+    title: "Advanced Patterns with Databricks"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Scaling data infrastructure for enterprise growth"

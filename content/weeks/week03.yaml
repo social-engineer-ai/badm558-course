@@ -1,0 +1,90 @@
+week: 3
+module: "Storage & Data Lake"
+title: "Data Lake Fundamentals"
+description: "Introduction to data lake architecture, zone structure, and file formats."
+status: "visible"
+
+learning_goals:
+  - "Distinguish data lake from data warehouse from database"
+  - "Understand the three-zone architecture (raw/cleaned/curated)"
+  - "Know when to use each storage pattern"
+  - "Choose appropriate file formats for different use cases"
+
+classes:
+  - number: 5
+    title: "What Is a Data Lake?"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Data Lake, Warehouse, or Database?"
+        duration: 12
+        layer: 2
+      - type: "video"
+        title: "S3 Bucket Configuration"
+        duration: 6
+        layer: 1
+        note: "TA-created"
+    topics:
+      - "Data lake vs data warehouse vs database"
+      - "Three-zone architecture"
+      - "When to use each storage pattern"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 3: Storage concepts"
+      - time: "5-25"
+        activity: "Discussion: What goes where? Classify different data types"
+      - time: "25-45"
+        activity: "Case: RetailChaos Corp - how a data lake brings order"
+      - time: "45-65"
+        activity: "JobMatch: Design the zone structure"
+      - time: "65-80"
+        activity: "Demo: Instructor's JobMatch data lake on AWS"
+
+  - number: 6
+    title: "File Formats and Partitioning"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "File Formats: The Trade-offs"
+        duration: 10
+        layer: 2
+      - type: "reading"
+        title: "Parquet vs CSV vs JSON comparison"
+    topics:
+      - "CSV, JSON, Parquet, ORC comparison"
+      - "Compression options"
+      - "Partitioning strategies"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 4: File format concepts"
+      - time: "5-25"
+        activity: "Discussion: When does file format choice matter most?"
+      - time: "25-50"
+        activity: "Lab 1 work session: Building the JobMatch data lake"
+      - time: "50-80"
+        activity: "Self-check: Validate your data lake structure"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 3: Storage Concepts"
+    points: 10
+  - type: "quiz"
+    title: "Quiz 4: File Formats"
+    points: 10
+
+labs:
+  - number: 1
+    title: "Building the JobMatch Data Lake"
+    due_this_week: true
+
+resources:
+  - title: "File Format Comparison Chart"
+    type: "reference"
+  - title: "RetailChaos Case Study"
+    type: "case"
+  - title: "Partitioning Best Practices"
+    type: "reading"
+
+case_study:
+  name: "JobMatch"
+  context: "Designing and implementing the three-zone data lake structure"

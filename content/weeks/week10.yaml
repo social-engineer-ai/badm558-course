@@ -1,0 +1,80 @@
+week: 10
+module: "Real-Time Patterns"
+title: "Batch vs Streaming"
+description: "Understanding when to use batch vs streaming and introduction to Kinesis."
+status: "visible"
+
+learning_goals:
+  - "Understand batch vs streaming trade-offs"
+  - "Know when real-time matters"
+  - "Introduction to AWS Kinesis"
+  - "Begin Lab 4"
+
+classes:
+  - number: 19
+    title: "Batch vs Streaming"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Batch vs Streaming: The Real Trade-offs"
+        duration: 15
+        layer: 2
+      - type: "reading"
+        title: "When real-time actually matters"
+    topics:
+      - "Batch processing patterns"
+      - "Streaming processing patterns"
+      - "Lambda architecture"
+      - "Kappa architecture"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 9: Batch vs streaming concepts"
+      - time: "5-25"
+        activity: "Discussion: When does latency really matter?"
+      - time: "25-45"
+        activity: "Multi-industry examples: Trading, IoT, e-commerce"
+      - time: "45-65"
+        activity: "JobMatch: What needs real-time?"
+      - time: "65-80"
+        activity: "Preview: Kinesis overview"
+
+  - number: 20
+    title: "AWS Kinesis"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Stream Processing Concepts"
+        duration: 10
+        layer: 2
+      - type: "video"
+        title: "Creating Kinesis Streams"
+        duration: 8
+        layer: 1
+    topics:
+      - "Kinesis Data Streams"
+      - "Kinesis Data Firehose"
+      - "Stream processing patterns"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 10: Streaming concepts"
+      - time: "5-30"
+        activity: "Demo: Kinesis setup and configuration"
+      - time: "30-80"
+        activity: "Lab 4 introduction and work session"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 9: Batch vs Streaming"
+    points: 10
+  - type: "quiz"
+    title: "Quiz 10: Streaming Concepts"
+    points: 10
+
+labs:
+  - number: 4
+    title: "Streaming Pipeline with Kinesis"
+    starts_this_week: true
+
+case_study:
+  name: "JobMatch"
+  context: "Building real-time event processing for user interactions"

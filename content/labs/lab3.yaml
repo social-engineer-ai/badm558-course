@@ -1,0 +1,72 @@
+lab: 3
+title: "Query Layer with Athena"
+module: "Query Layer"
+weeks: [7, 8]
+points: 30
+status: "visible"
+
+overview: |
+  Build the query layer using AWS Athena to enable business analysts to query
+  JobMatch data. Optimize queries for performance and cost, and create views
+  for common business questions.
+
+objectives:
+  - "Configure Athena workgroups"
+  - "Write optimized SQL queries"
+  - "Create views for business analysts"
+  - "Implement partitioning for performance"
+  - "Analyze query cost and performance"
+
+prerequisites:
+  - "Completed Lab 2"
+  - "Curated data in Parquet format"
+  - "Glue catalog tables configured"
+
+resources_to_create:
+  - type: "Athena Workgroup"
+    name: "jobmatch_{username}_workgroup"
+  - type: "Athena View"
+    name: "v_candidate_summary"
+  - type: "Athena View"
+    name: "v_job_metrics"
+  - type: "Athena View"
+    name: "v_application_funnel"
+
+rubric:
+  - requirement: "Workgroup configured correctly"
+    points: 5
+  - requirement: "Query results location set"
+    points: 5
+  - requirement: "Candidate summary view created"
+    points: 10
+  - requirement: "Job metrics view created"
+    points: 10
+  - requirement: "Application funnel view created"
+    points: 10
+  - requirement: "Queries use partitions effectively"
+    points: 5
+  - requirement: "Query performance acceptable (<30s)"
+    points: 5
+  - requirement: "Documentation provided"
+    points: 5
+
+business_questions:
+  - "How many candidates applied to jobs in each category?"
+  - "What is the application-to-interview conversion rate?"
+  - "Which job postings have the highest response rates?"
+  - "What is the average time from application to decision?"
+  - "How do salary expectations compare to offers?"
+
+performance_targets:
+  max_query_time: "30 seconds"
+  max_data_scanned: "100 MB per query"
+
+starter_code:
+  file: "lab3_starter.sql"
+
+self_check:
+  command: "python lab3_student_check.py --username YOUR_USERNAME"
+
+case_study:
+  name: "JobMatch"
+  context: "Enabling self-service analytics for business stakeholders"

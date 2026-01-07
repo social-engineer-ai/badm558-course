@@ -1,0 +1,62 @@
+week: 16
+module: "Final Presentations"
+title: "Final Project Presentations"
+description: "Project demonstrations and architecture reviews."
+status: "visible"
+
+learning_goals:
+  - "Present and defend architectural decisions"
+  - "Evaluate peer architectures"
+  - "Synthesize semester learning"
+
+classes:
+  - number: 31
+    title: "Final Presentations Day 1"
+    duration: 80
+    topics:
+      - "Team presentations"
+      - "Architecture reviews"
+      - "Q&A sessions"
+    activities:
+      - time: "0-80"
+        activity: "Final project presentations (Teams 1-5)"
+
+  - number: 32
+    title: "Final Presentations Day 2"
+    duration: 80
+    topics:
+      - "Team presentations"
+      - "Course wrap-up"
+      - "Career connections"
+    activities:
+      - time: "0-60"
+        activity: "Final project presentations (Teams 6-10)"
+      - time: "60-80"
+        activity: "Course wrap-up and next steps"
+
+assessments:
+  - type: "project"
+    title: "Final Project"
+    points: 250
+    components:
+      - name: "Infrastructure Implementation"
+        percentage: 45
+        method: "Automated checks"
+      - name: "Architecture Decision Document"
+        percentage: 35
+        method: "LLM-assisted grading"
+      - name: "Presentation"
+        percentage: 20
+        method: "Rubric-based, peer + instructor"
+
+resources:
+  - title: "Final Project Requirements"
+    type: "document"
+  - title: "Presentation Guidelines"
+    type: "document"
+  - title: "Architecture Document Template"
+    type: "template"
+
+case_study:
+  name: "JobMatch"
+  context: "Final comprehensive data infrastructure for the JobMatch platform"

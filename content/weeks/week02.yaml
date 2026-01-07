@@ -1,0 +1,83 @@
+week: 2
+module: "Foundations"
+title: "AWS Foundations & The JobMatch Platform"
+description: "Core AWS concepts including regions, IAM, and deep dive into JobMatch data."
+status: "visible"
+
+learning_goals:
+  - "Understand regions, availability zones, and why they matter"
+  - "Grasp IAM conceptually (not configuration)"
+  - "Understand the shared responsibility model"
+  - "Understand JobMatch data model deeply"
+
+classes:
+  - number: 3
+    title: "AWS Core Concepts"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Navigating AWS Console"
+        duration: 8
+        layer: 1
+        note: "TA-created"
+      - type: "video"
+        title: "Cloud Regions and Reliability"
+        duration: 10
+        layer: 2
+      - type: "reading"
+        title: "AWS Academy: Cloud Foundations Module 2"
+    topics:
+      - "AWS regions and availability zones"
+      - "IAM concepts and shared responsibility"
+      - "Hands-on with S3"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 2: Cloud concepts from videos"
+      - time: "5-25"
+        activity: "Discussion: Why does region selection matter?"
+      - time: "25-45"
+        activity: "Case: A company choosing AWS region for EU expansion"
+      - time: "45-70"
+        activity: "Hands-on: Create S3 bucket, explore region settings"
+      - time: "70-80"
+        activity: "Intro to JobMatch data structure"
+
+  - number: 4
+    title: "Understanding JobMatch Data"
+    duration: 80
+    pre_class:
+      - type: "reading"
+        title: "JobMatch Data Model documentation"
+      - type: "explore"
+        title: "Download and examine sample JobMatch datasets"
+    topics:
+      - "JobMatch entities: candidates, jobs, companies, events"
+      - "Business questions and data requirements"
+      - "Mini Project 1 introduction"
+    activities:
+      - time: "0-20"
+        activity: "Deep dive: JobMatch entities"
+      - time: "20-40"
+        activity: "Discussion: What questions would the business want to answer?"
+      - time: "40-60"
+        activity: "Exercise: Map business questions to data requirements"
+      - time: "60-80"
+        activity: "Preview Mini Project 1; Form project teams"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 2: Cloud Concepts"
+    points: 10
+    description: "Cloud concepts from videos, paper-based"
+
+resources:
+  - title: "JobMatch Data Model"
+    type: "document"
+  - title: "Sample Datasets (CSV)"
+    type: "data"
+  - title: "Business Questions Worksheet"
+    type: "exercise"
+
+case_study:
+  name: "JobMatch"
+  context: "Understanding the data model and identifying infrastructure requirements"

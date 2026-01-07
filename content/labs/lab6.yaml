@@ -1,0 +1,95 @@
+lab: 6
+title: "Advanced Patterns with Databricks"
+module: "Advanced Patterns"
+weeks: [13, 14]
+points: 30
+status: "visible"
+
+overview: |
+  Explore advanced data processing patterns using Databricks Community Edition.
+  Work with Delta Lake, implement medallion architecture, and build optimized
+  analytics pipelines.
+
+objectives:
+  - "Set up Databricks workspace"
+  - "Implement medallion architecture"
+  - "Use Delta Lake features"
+  - "Optimize Spark jobs"
+  - "Compare with AWS-native approach"
+
+prerequisites:
+  - "Completed Labs 1-5"
+  - "Databricks Community Edition account"
+  - "Understanding of Spark basics"
+
+resources_to_create:
+  - type: "Databricks Notebook"
+    name: "01_bronze_ingestion"
+  - type: "Databricks Notebook"
+    name: "02_silver_transformation"
+  - type: "Databricks Notebook"
+    name: "03_gold_analytics"
+  - type: "Delta Table"
+    name: "bronze_candidates"
+  - type: "Delta Table"
+    name: "silver_candidates"
+  - type: "Delta Table"
+    name: "gold_candidate_metrics"
+
+rubric:
+  - requirement: "Bronze layer implemented"
+    points: 10
+  - requirement: "Silver layer transformations"
+    points: 10
+  - requirement: "Gold layer aggregations"
+    points: 10
+  - requirement: "Delta Lake features used"
+    points: 5
+  - requirement: "Performance optimization"
+    points: 5
+  - requirement: "Comparison document"
+    points: 10
+
+medallion_architecture:
+  bronze:
+    description: "Raw data ingestion"
+    format: "Delta"
+    operations:
+      - "Schema inference"
+      - "Data type preservation"
+      - "Audit columns"
+  silver:
+    description: "Cleaned, validated data"
+    format: "Delta"
+    operations:
+      - "Data quality checks"
+      - "Deduplication"
+      - "Type casting"
+      - "Null handling"
+  gold:
+    description: "Business-level aggregates"
+    format: "Delta"
+    operations:
+      - "Aggregations"
+      - "Feature engineering"
+      - "Analytics-ready views"
+
+delta_features_to_explore:
+  - "Time travel queries"
+  - "VACUUM operations"
+  - "OPTIMIZE and Z-ORDER"
+  - "Schema evolution"
+  - "Change data feed"
+
+starter_code:
+  files:
+    - "lab6_bronze.py"
+    - "lab6_silver.py"
+    - "lab6_gold.py"
+
+self_check:
+  command: "python lab6_student_check.py --username YOUR_USERNAME"
+
+case_study:
+  name: "JobMatch"
+  context: "Exploring modern lakehouse patterns for scalable analytics"

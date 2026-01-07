@@ -1,0 +1,65 @@
+week: 4
+module: "Storage & Data Lake"
+title: "Data Lake Implementation"
+description: "Hands-on implementation of data lake with AWS Glue catalog."
+status: "visible"
+
+learning_goals:
+  - "Configure AWS Glue Data Catalog"
+  - "Create and run Glue crawlers"
+  - "Query data lake with Athena"
+  - "Complete Lab 1"
+
+classes:
+  - number: 7
+    title: "AWS Glue Catalog"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "AWS Glue Data Catalog Overview"
+        duration: 8
+        layer: 1
+      - type: "reading"
+        title: "Schema-on-Read vs Schema-on-Write"
+    topics:
+      - "What is a data catalog?"
+      - "Glue crawlers and schema discovery"
+      - "Tables, databases, and partitions"
+    activities:
+      - time: "0-20"
+        activity: "Discussion: Why do we need a data catalog?"
+      - time: "20-50"
+        activity: "Hands-on: Create Glue database and crawler"
+      - time: "50-80"
+        activity: "Lab 1 completion work session"
+
+  - number: 8
+    title: "Lab 1 Completion & Review"
+    duration: 80
+    topics:
+      - "Lab 1 troubleshooting"
+      - "Common issues and solutions"
+      - "Introduction to transformation"
+    activities:
+      - time: "0-40"
+        activity: "Lab 1 completion and self-check"
+      - time: "40-60"
+        activity: "Review: Common issues from Lab 1"
+      - time: "60-80"
+        activity: "Preview: Transformation concepts"
+
+assessments:
+  - type: "lab"
+    title: "Lab 1: Building the JobMatch Data Lake"
+    points: 30
+    due: "End of Week 4"
+
+labs:
+  - number: 1
+    title: "Building the JobMatch Data Lake"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Completing the data lake foundation with cataloging"

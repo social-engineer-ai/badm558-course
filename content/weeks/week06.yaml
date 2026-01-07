@@ -1,0 +1,63 @@
+week: 6
+module: "Transformation"
+title: "AWS Glue Implementation"
+description: "Hands-on implementation of ETL pipeline with AWS Glue."
+status: "visible"
+
+learning_goals:
+  - "Build Glue ETL jobs"
+  - "Implement data transformations"
+  - "Handle data quality issues"
+  - "Complete Lab 2"
+
+classes:
+  - number: 11
+    title: "Glue Job Development"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Glue Job Advanced Features"
+        duration: 10
+        layer: 1
+      - type: "reading"
+        title: "PySpark basics for Glue"
+    topics:
+      - "Glue job scripts and bookmarks"
+      - "PySpark for transformation"
+      - "Error handling in ETL"
+    activities:
+      - time: "0-30"
+        activity: "Demo: Advanced Glue job features"
+      - time: "30-80"
+        activity: "Lab 2 work session"
+
+  - number: 12
+    title: "Lab 2 Completion"
+    duration: 80
+    topics:
+      - "Lab 2 troubleshooting"
+      - "ETL best practices"
+      - "Introduction to query layer"
+    activities:
+      - time: "0-50"
+        activity: "Lab 2 completion and self-check"
+      - time: "50-70"
+        activity: "Review: Common ETL patterns"
+      - time: "70-80"
+        activity: "Preview: Query layer concepts"
+
+assessments:
+  - type: "lab"
+    title: "Lab 2: ETL Pipeline with AWS Glue"
+    points: 30
+    due: "End of Week 6"
+
+labs:
+  - number: 2
+    title: "ETL Pipeline with AWS Glue"
+    due_this_week: true
+    submission: true
+
+case_study:
+  name: "JobMatch"
+  context: "Building transformation pipeline to clean and prepare data"

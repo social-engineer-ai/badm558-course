@@ -1,0 +1,74 @@
+lab: 2
+title: "ETL Pipeline with AWS Glue"
+module: "Transformation"
+weeks: [5, 6]
+points: 30
+status: "visible"
+
+overview: |
+  Build an ETL pipeline using AWS Glue to transform raw JobMatch data into
+  cleaned and curated datasets. Implement data quality checks and handle
+  common data issues.
+
+objectives:
+  - "Create AWS Glue ETL jobs"
+  - "Implement data cleaning transformations"
+  - "Handle data quality issues"
+  - "Write data to Parquet format"
+  - "Implement job bookmarks for incremental processing"
+
+prerequisites:
+  - "Completed Lab 1"
+  - "Understanding of PySpark basics"
+  - "Raw data in data lake"
+
+resources_to_create:
+  - type: "Glue Job"
+    name: "jobmatch_{username}_etl_raw_to_cleaned"
+  - type: "Glue Job"
+    name: "jobmatch_{username}_etl_cleaned_to_curated"
+  - type: "S3 Output"
+    path: "s3://jobmatch-{username}-datalake/cleaned/"
+  - type: "S3 Output"
+    path: "s3://jobmatch-{username}-datalake/curated/"
+
+rubric:
+  - requirement: "Raw to cleaned ETL job created"
+    points: 10
+  - requirement: "Data type corrections implemented"
+    points: 5
+  - requirement: "Null handling implemented"
+    points: 5
+  - requirement: "Cleaned to curated job created"
+    points: 10
+  - requirement: "Aggregations and joins implemented"
+    points: 5
+  - requirement: "Output in Parquet format"
+    points: 5
+  - requirement: "Job bookmarks configured"
+    points: 5
+  - requirement: "Quality checks pass"
+    points: 10
+
+transformations:
+  raw_to_cleaned:
+    - "Standardize date formats"
+    - "Handle null values"
+    - "Correct data types"
+    - "Remove duplicates"
+    - "Normalize text fields"
+  cleaned_to_curated:
+    - "Join candidates with applications"
+    - "Calculate derived metrics"
+    - "Create aggregated views"
+    - "Optimize for query patterns"
+
+starter_code:
+  file: "lab2_starter.py"
+
+self_check:
+  command: "python lab2_student_check.py --username YOUR_USERNAME"
+
+case_study:
+  name: "JobMatch"
+  context: "Cleaning and preparing job and candidate data for analytics"

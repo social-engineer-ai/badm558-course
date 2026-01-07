@@ -1,0 +1,81 @@
+week: 5
+module: "Transformation"
+title: "ETL Fundamentals"
+description: "Understanding ETL vs ELT patterns and AWS Glue for transformation."
+status: "visible"
+
+learning_goals:
+  - "Distinguish ETL from ELT and know when to use each"
+  - "Understand data quality dimensions"
+  - "Use AWS Glue for serverless transformation"
+  - "Begin Lab 2"
+
+classes:
+  - number: 9
+    title: "ETL vs ELT"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "ETL vs ELT: When and Why"
+        duration: 12
+        layer: 2
+      - type: "reading"
+        title: "Transformation patterns in modern data stacks"
+    topics:
+      - "ETL vs ELT trade-offs"
+      - "When to transform early vs late"
+      - "Transformation tools landscape"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 5: Transformation concepts"
+      - time: "5-25"
+        activity: "Discussion: When would you choose ETL over ELT?"
+      - time: "25-45"
+        activity: "Case: E-commerce company transformation strategy"
+      - time: "45-65"
+        activity: "JobMatch: Design transformation pipeline"
+      - time: "65-80"
+        activity: "Demo: AWS Glue job basics"
+
+  - number: 10
+    title: "Data Quality & Cleaning"
+    duration: 80
+    pre_class:
+      - type: "video"
+        title: "Data Quality: The Hidden Cost"
+        duration: 10
+        layer: 2
+      - type: "video"
+        title: "Creating AWS Glue Jobs"
+        duration: 8
+        layer: 1
+    topics:
+      - "Data quality dimensions"
+      - "Common data quality issues"
+      - "Quality checks and validation"
+    activities:
+      - time: "0-5"
+        activity: "Quiz 6: Data quality concepts"
+      - time: "5-25"
+        activity: "Discussion: What does 'bad data' cost?"
+      - time: "25-55"
+        activity: "Lab 2 introduction and work session"
+      - time: "55-80"
+        activity: "Hands-on: Implement data quality checks"
+
+assessments:
+  - type: "quiz"
+    title: "Quiz 5: Transformation Concepts"
+    points: 10
+  - type: "quiz"
+    title: "Quiz 6: Data Quality"
+    points: 10
+
+labs:
+  - number: 2
+    title: "ETL Pipeline with AWS Glue"
+    starts_this_week: true
+
+case_study:
+  name: "JobMatch"
+  context: "Designing transformation pipeline for job and candidate data"
